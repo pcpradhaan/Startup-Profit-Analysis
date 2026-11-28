@@ -57,5 +57,5 @@ The Power BI dashboard provides:
 Conclusion
 The analysis confirms that investment in R&D is the most significant contributor to startup profitability. Organizations can improve profit by prioritizing innovation-focused investments while optimizing marketing and administrative expenditures.
 
-Author: Prafulla Chandra Pradhan
+Author: Prafulla Chandra Pradhan,
 Project Type: Data Analytics Capstone Project (DataMites)
